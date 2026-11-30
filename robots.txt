@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1001-com-az-tr.onrender.com/sitemap.xml
