@@ -30,7 +30,7 @@ if (search) {
       item.hidden = !terms.every(word => name.includes(word));
       if (!item.hidden) count++;
     }
-    document.querySelector('#count').textContent = count+' '+catalogue.dataset.word;
+    document.querySelector('#count').textContent = count+' '+(count===1 && document.documentElement.lang==='en'?'game':catalogue.dataset.word);
     document.querySelector('#no-results').hidden = count !== 0;
   });
 }
